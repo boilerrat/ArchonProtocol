@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.env.local
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.o
+*.a
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude
+.claude
+claude.md
